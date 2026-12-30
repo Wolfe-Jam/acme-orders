@@ -1,0 +1,74 @@
+{
+  "birthCertificate": {
+    "born": "2026-12-30T04:50:56.405Z",
+    "birthDNA": 47,
+    "birthDNASource": "init",
+    "projectDNA": "8652716493380dd3",
+    "certificate": "FAF-2026-ACMEORDE-ROZL"
+  },
+  "versions": [
+    {
+      "version": "v1.0.0",
+      "timestamp": "2026-12-30T04:50:56.405Z",
+      "score": 47,
+      "changes": [
+        "Birth — initial context"
+      ],
+      "growth": 0
+    },
+    {
+      "version": "v1.0.1",
+      "timestamp": "2026-12-30T04:51:24.713Z",
+      "score": 100,
+      "changes": [
+        "faf go — filled 9 slots"
+      ],
+      "growth": 53
+    }
+  ],
+  "current": {
+    "version": "v1.0.1",
+    "score": 100,
+    "lastSync": "2026-12-30T04:51:24.713Z"
+  },
+  "growth": {
+    "totalGrowth": 53,
+    "daysActive": 0,
+    "milestones": [
+      {
+        "type": "birth",
+        "score": 47,
+        "date": "2026-12-30T04:50:56.405Z",
+        "version": "v1.0.0",
+        "label": "Birth",
+        "emoji": "🐣"
+      },
+      {
+        "type": "doubled",
+        "score": 100,
+        "date": "2026-12-30T04:51:24.713Z",
+        "version": "v1.0.1",
+        "label": "Doubled",
+        "emoji": "2️⃣"
+      },
+      {
+        "type": "peak",
+        "score": 100,
+        "date": "2026-12-30T04:51:24.713Z",
+        "version": "v1.0.1",
+        "label": "Peak",
+        "emoji": "🏔️"
+      },
+      {
+        "type": "current",
+        "score": 100,
+        "date": "2026-12-30T04:51:24.713Z",
+        "version": "v1.0.1",
+        "label": "Current",
+        "emoji": "📍"
+      }
+    ]
+  },
+  "lastModified": "2026-12-30T04:51:24.714Z",
+  "format": "faf-dna-v1"
+}

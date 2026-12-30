@@ -1,0 +1,15 @@
+{
+  "name": "acme-orders",
+  "description": "Orders API for the Acme shop",
+  "scripts": {
+    "build": "esbuild src/server.js --bundle --platform=node --packages=external --outfile=dist/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  },
+  "license": "MIT"
+}

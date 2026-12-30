@@ -1,0 +1,47 @@
+faf_version: "3.0"
+project:
+  name: acme-orders
+  goal: "Orders API for the Acme shop"
+  main_language: JavaScript
+  type: backend  # found: backend framework
+stack:
+  frontend: slotignored
+  css_framework: slotignored
+  ui_library: slotignored
+  state_management: slotignored
+  backend: Express
+  api_type: "REST"
+  runtime: Node.js
+  database: PostgreSQL
+  connection: pg
+  hosting: "Fly.io"
+  build: esbuild
+  cicd: GitHub Actions
+  monorepo_tool: slotignored
+  package_manager: slotignored
+  workspaces: slotignored
+  admin: slotignored
+  cache: slotignored
+  search: slotignored
+  storage: slotignored
+human_context:
+  who: "The Acme shop's storefront and its support team"
+  what: "A REST API that takes and tracks the shop's orders"
+  why: "Orders were tracked by hand in a spreadsheet"
+  where: "Fly.io, behind the Acme storefront"
+  when: "Beta since December 2026"
+  how: "Express routes over a PostgreSQL orders table"
+monorepo:
+  packages_count: slotignored
+  build_orchestrator: slotignored
+  versioning_strategy: slotignored
+  shared_configs: slotignored
+  remote_cache: slotignored
+tech_stack:
+  - JavaScript
+  - Express
+  - esbuild
+key_files:
+  - package.json
+commands:
+  build: npm run build
